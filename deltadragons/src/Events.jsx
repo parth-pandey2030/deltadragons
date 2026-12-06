@@ -2,6 +2,9 @@ import React, { useMemo } from 'react';
 
 const EVENTS = [
     // No events are currently scheduled. Add events here in the format below.
+    // { date: "2026-10-24", title: "Preseason scrimmage", place: "Local high school gym", type: "Scrimmage" }
+    { date: "2027-1-9", title: "First Competition", place: "Francis Scott Key High School", type: "Competition" },
+    { date: "2027-1-27", title: "Srihitha has a crush on Advaith", place: "Grace Hopper Center", type: "Competition" }
 ]
 
 function EventItem({ event }) {

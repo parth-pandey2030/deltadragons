@@ -65,12 +65,6 @@ export default function Fundraiser({CONFIG, AMOUNTS = []}) {
             Payments open in the payment app with the amount filled in. Tell us your name in the note if you'd like a
             thank-you.
             </p>
-            {needsSetup && (
-            <p className="warn">
-                Team: add your real PayPal, Venmo and Cash App usernames in CONFIG at the top of this file to turn these
-                buttons on.
-            </p>
-            )}
         </div>
         );
     };

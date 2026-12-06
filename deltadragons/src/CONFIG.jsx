@@ -1,7 +1,8 @@
 const CONFIG = {
-    paypal: "deltadragons", // paypal.me/YourPayPalName
-    venmo: "Your-Venmo-Name", // venmo.com/u/Your-Venmo-Name
-    cashapp: "YourCashtag", // cash.app/$YourCashtag (no $)
+    paypal: "deltadragons",
+    venmo: "Your-Venmo-Name", 
+    cashapp: "YourCashtag", 
+    gofundme: "not-defined",
     goal: 5000,
     raised: 1250,
 };
