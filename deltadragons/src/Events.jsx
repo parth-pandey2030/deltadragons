@@ -1,11 +1,11 @@
 import React, { useMemo } from 'react';
 
 const EVENTS = [
-    // No events are currently scheduled. Add events here in the format below.
-    // { date: "2026-10-24", title: "Preseason scrimmage", place: "Local high school gym", type: "Scrimmage" }
-    { date: "2027-1-9", title: "First Competition", place: "Francis Scott Key High School", type: "Competition" },
-    { date: "2027-1-27", title: "Grace Hopper Competition", place: "Grace Hopper Center", type: "Competition" }
-]
+  // Add events here in the format below.
+  // { date: "2026-10-24", title: "Preseason scrimmage", place: "Local high school gym", type: "Scrimmage" }
+  { date: "2027-01-09", title: "First Competition", place: "Francis Scott Key High School", type: "Competition" },
+  { date: "2027-01-27", title: "Grace Hopper Competition", place: "Grace Hopper Center", type: "Competition" }
+];
 
 function EventItem({ event }) {
     const d = new Date(event.date + "T00:00:00");
