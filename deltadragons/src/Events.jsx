@@ -26,6 +26,7 @@ function EventItem({ event }) {
     );
   }
 
+
 export default function Events() {
     const upcoming = useMemo(() => {
       const today = new Date();
