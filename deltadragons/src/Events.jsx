@@ -4,7 +4,7 @@ const EVENTS = [
     // No events are currently scheduled. Add events here in the format below.
     // { date: "2026-10-24", title: "Preseason scrimmage", place: "Local high school gym", type: "Scrimmage" }
     { date: "2027-1-9", title: "First Competition", place: "Francis Scott Key High School", type: "Competition" },
-    { date: "2027-1-27", title: "Srihitha has a crush on Advaith", place: "Grace Hopper Center", type: "Competition" }
+    { date: "2027-1-27", title: "Grace Hopper Competition", place: "Grace Hopper Center", type: "Competition" }
 ]
 
 function EventItem({ event }) {
@@ -42,13 +42,13 @@ export default function Events() {
           <p className="lede">
             Come watch a match, say hello, or help us out. Events that have passed disappear on their own.
           </p>
-          <ul className="events">
-            {upcoming.length ? (
-              upcoming.map((e) => <EventItem key={e.date + e.title} event={e} />)
-            ) : (
-              <li className="empty">No events are scheduled right now. Check back soon.</li>
-            )}
-          </ul>
+          {upcoming.length > 0 && (
+            <ul className="events">
+              {upcoming.map((e) => (
+                <EventItem key={e.date + e.title} event={e} />
+              ))}
+            </ul>
+          )}
         </div>
       </section>
     );
